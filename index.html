@@ -1,0 +1,82 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giao diện Đáp ứng (Responsive)</title>
+
+    <style>
+      body {
+        text-align: center;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      .card {
+        display: inline-block;
+        width: 33%;
+        box-sizing: border-box;
+        border: 1px solid #e0e0e0;
+        padding: 15px;
+        text-align: center;
+      }
+
+      .product-desc {
+        font-size: 14px;
+      }
+
+      .product-price {
+        color: #e74c3c;
+        font-weight: bold;
+      }
+
+      .buy-btn {
+        background-color: #3498db;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        border: none;
+        font-weight: bold;
+      }
+
+      @media screen and (max-width: 768px) {
+        .card {
+          width: 100%;
+          justify-content: center;
+          margin-bottom: 30px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Danh sách sản phẩm nổi bật</h2>
+      <div class="card">
+        <h3 class="product-name">Laptop Gaming Cao Cấp</h3>
+        <p class="product-desc">
+          Hiệu năng vượt trội, màn hình 144Hz cho trải nghiệm chơi game mượt mà.
+        </p>
+        <p class="product-price">25.000.000 VNĐ</p>
+        <button class="buy-btn">Mua ngay</button>
+      </div>
+      <div class="card">
+        <h3 class="product-name">Điện Thoại Chụp Ảnh Khủng</h3>
+        <p class="product-desc">
+          Camera 108MP, pin trâu 5000mAh, sạc nhanh 65W.
+        </p>
+        <p class="product-price">12.500.000 VNĐ</p>
+        <button class="buy-btn">Mua ngay</button>
+      </div>
+      <div class="card">
+        <h3 class="product-name">Tai Nghe Chống Ồn Chủ Động</h3>
+        <p class="product-desc">
+          Cách âm tuyệt đối, âm thanh vòm 360 độ, nghe nhạc cực đã.
+        </p>
+        <p class="product-price">4.200.000 VNĐ</p>
+        <button class="buy-btn">Mua ngay</button>
+      </div>
+    </div>
+  </body>
+</html>
